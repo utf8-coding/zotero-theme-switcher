@@ -1,0 +1,15 @@
+{
+  "manifest_version": 2,
+  "name": "Zotero Theme Switcher",
+  "version": "1.0.4",
+  "description": "Adds a toolbar button to quickly toggle dark mode.",
+  "author": "Weave",
+  "applications": {
+    "zotero": {
+      "id": "theme-switcher@weave.local",
+      "update_url": "https://example.com/updates.json",
+      "strict_min_version": "7.0",
+      "strict_max_version": "9.0.*"
+    }
+  }
+}

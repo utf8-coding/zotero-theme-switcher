@@ -1,1 +1,5 @@
 node_modules/
+bun.lockb
+*.xpi
+bootstrap.js
+toolkit_docs.txt

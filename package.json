@@ -1,0 +1,15 @@
+{
+  "name": "zotero_dark_switch",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "esbuild": "^0.28.0",
+    "zotero-plugin-toolkit": "^5.1.2",
+    "zotero-types": "^4.1.2"
+  },
+  "peerDependencies": {
+    "typescript": "^6.0.2"
+  }
+}
